@@ -9,7 +9,7 @@ You will receive an onboarding email. You will find the following information wi
 * ADT app client ID, to request the Token for accessing the API
 * External ID, which is used for the cross account role accessing.
 
-### Generate Access Token and ID Token:
+## Generate Access Token and ID Token:
 You will need an Access Token in order to change your password. You will need an ID Token for authenticating you requests in ADT.
 
 Create file auth.json with the following content (or find a template in this [repository](https://github.com/bosch-engineering/automotive_data_transformer_support)):
