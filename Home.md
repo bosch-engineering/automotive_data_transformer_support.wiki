@@ -8,7 +8,7 @@ http://automotive-data-transformer.com
 You will need an AWS account. 
 
 ## How to get access to ADT?
-Contact Tim Sibold (email: tim.sibold[at]de.bosch.com), if you have interest in ADT and would like to get access for a free trial. 
+Contact Tim Sibold tim.sibold@de.bosch.com, if you have interest in ADT and would like to get access for a free trial. 
 
 ## How to use ADT
 Read our user documentation.
@@ -17,4 +17,4 @@ Read our user documentation.
 Please [create support issue](https://github.com/bosch-engineering/automotive_data_transformer_support/issues).
 
 ## Contact us
-automotive-data-transformer[at]bosch.com
+automotive-data-transformer@bosch.com
