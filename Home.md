@@ -4,6 +4,17 @@ The automotive data transformer is a cloud-native measurement data processor for
 ## Website
 http://automotive-data-transformer.com
 
-## How to get access to ADT?
+## Prerequisites for using ADT?
+You will need an AWS account. 
 
+## How to get access to ADT?
 Contact Tim Sibold tim.sibold@de.bosch.com if you have interest in ADT and would like to get access for a free trial. 
+
+## How to use ADT
+Read our user documentation.
+
+## Support
+Please [create support issue](https://github.com/bosch-engineering/automotive_data_transformer_support/issues).
+
+## Contact us
+automotive-data-transformer[at]bosch.com
