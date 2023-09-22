@@ -15,6 +15,3 @@ Read our user documentation.
 
 ## Support
 Please [create support issue](https://github.com/bosch-engineering/automotive_data_transformer_support/issues).
-
-## Contact us
-automotive-data-transformer@bosch.com
