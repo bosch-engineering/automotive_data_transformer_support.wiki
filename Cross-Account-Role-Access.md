@@ -2,7 +2,16 @@ Before you do this, please read about the cross account role access at first: <b
 https://aws.amazon.com/blogs/apn/securely-accessing-customer-aws-accounts-with-cross-account-iam-roles/
 
 ## Create Cross-Account Role to grant ADT Access to your S3 Bucket
+1. Download the [CloudFormation Template](https://github.com/bosch-engineering/automotive_data_transformer_support/blob/main/cross_account_role.json) for the cross-account role.
 
+2. Create a new CloudFormation Stack in AWS CloudFormation Service:
 
+![image](https://github.com/bosch-engineering/automotive_data_transformer_support/assets/91074947/15dde2e8-b4bf-45d6-a2dc-cdc533db700d)
 
+3. Fill the form for creating the stack:
 
+![image](https://github.com/bosch-engineering/automotive_data_transformer_support/assets/54136241/55992762-2b74-4970-848e-5908318ec9ce)
+
+* External id and the ADT account ID (MasterAccountName) are contains in the onboarding email.
+
+4. Build the stack.
