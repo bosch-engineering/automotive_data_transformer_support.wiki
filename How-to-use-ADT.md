@@ -24,7 +24,9 @@ Open the request "Quick Start Export Signal". Fill the needed fields. The input 
 
 You will find the exported parquet file of the chosen signal in the output folder.
 
+## Want to know more about how to use ADT?
+### Checkout our Postman Collection
+https://github.com/bosch-engineering/automotive_data_transformer_support/blob/main/adt_v1.postman_collection.json\
 
-## Links
-OpenAPI doc: https://github.com/bosch-engineering/automotive_data_transformer_support/blob/main/adt_openapi_v1.json
-Postman Collection: tbd
+### OpenAPI Doc
+https://github.com/bosch-engineering/automotive_data_transformer_support/blob/main/adt_openapi_v1.json
