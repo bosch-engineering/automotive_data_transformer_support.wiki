@@ -11,7 +11,7 @@ You will need an AWS account.
 Contact Tim Sibold tim.sibold@de.bosch.com, if you have interest in ADT and would like to get access for a free trial. 
 
 ## How to use ADT
-1. Get the [User Account](https://github.com/bosch-engineering/automotive_data_transformer_support/wiki/User-Account)
+1. Get the [ADT User Account](https://github.com/bosch-engineering/automotive_data_transformer_support/wiki/ADT-User-Account)
 2. Setup [Cross Account Role Access](https://github.com/bosch-engineering/automotive_data_transformer_support/wiki/Cross-Account-Role-Access)
 3. Read the API Documentation
 
