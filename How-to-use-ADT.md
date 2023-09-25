@@ -26,7 +26,7 @@ You will find the exported parquet file of the chosen signal in the output folde
 
 ## Want to know more about how to use ADT?
 ### Checkout our Postman Collection
-https://github.com/bosch-engineering/automotive_data_transformer_support/blob/main/adt_v1.postman_collection.json\
+https://github.com/bosch-engineering/automotive_data_transformer_support/blob/main/adt_v1.postman_collection.json
 
 ### OpenAPI Doc
 https://github.com/bosch-engineering/automotive_data_transformer_support/blob/main/adt_openapi_v1.json
