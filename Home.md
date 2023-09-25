@@ -12,7 +12,7 @@ Contact Tim Sibold tim.sibold@de.bosch.com, if you have interest in ADT and woul
 
 ## How to use ADT
 1. Get the [User Account](https://github.com/bosch-engineering/automotive_data_transformer_support/wiki/User-Account)
-2. Setup Cross Account Access
+2. Setup [Cross Account Role Access](https://github.com/bosch-engineering/automotive_data_transformer_support/wiki/Cross-Account-Role-Access)
 3. Read the API Documentation
 
 
