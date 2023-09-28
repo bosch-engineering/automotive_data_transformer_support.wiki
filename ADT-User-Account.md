@@ -1,6 +1,3 @@
-## Access ADT
-Contact Tim Sibold tim.sibold@de.bosch.com if you have not done yet. 
-
 ## Your ADT User Account
 You will receive an onboarding email. You will find the following information within this email, which are needed to use ADT:
 
