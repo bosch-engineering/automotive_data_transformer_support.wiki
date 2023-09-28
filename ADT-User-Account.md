@@ -39,7 +39,7 @@ As a result you get the following output:
 }
 ```
 
-## Change your passowrd
+## Change your password
 Create a file named change-password.json (you can find template in this [repository](https://github.com/bosch-engineering/automotive_data_transformer_support)) with the following content:
 ```
 { "AccessToken": "string", "PreviousPassword": "string", "ProposedPassword": "string" }
