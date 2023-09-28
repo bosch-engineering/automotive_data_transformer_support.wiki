@@ -17,4 +17,4 @@ We have deployed our service with multi-region failover mechanism. The secondary
 Check your proxy settings. Maybe you are using ADT behind a corporate proxy. 
 
 ❓ I still get "Internal Server Error" ☹️ <br>
-Please double check attributes in your request. If everything looks correct, contact our support team by sending an Email to Tim Sibold [tim.sibold@de.bosch.com](mailto:tim.sibold@de.bosch.com).
+Please double check attributes in your request. If everything looks correct, contact our support team by sending an Email to us automotive-data-transformer@bosch.com.
