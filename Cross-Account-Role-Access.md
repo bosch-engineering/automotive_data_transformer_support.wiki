@@ -7,7 +7,7 @@
 
 3. Fill the form for creating the stack:
 
-![image](https://github.com/bosch-engineering/automotive_data_transformer_support/assets/54136241/55992762-2b74-4970-848e-5908318ec9ce)
+![image](https://github.com/bosch-engineering/automotive_data_transformer_support/assets/54136241/b2595595-1c79-4c4c-84d3-e3d32163b72d)
 
 * External id and the ADT account ID (MasterAccountName) are contains in the onboarding email.
 
