@@ -9,7 +9,7 @@
 
 ![image](https://github.com/bosch-engineering/automotive_data_transformer_support/assets/54136241/b2595595-1c79-4c4c-84d3-e3d32163b72d)
 
-* External id and the ADT account ID (MasterAccountName) are contains in the onboarding email.
+* You can find the external ID and the ADT account ID (MasterAccountName) in the onboarding email.
 
 4. Build the stack.
 
