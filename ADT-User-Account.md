@@ -7,7 +7,7 @@ You will receive an onboarding email. You will find the following information wi
 * Your email address, which is your account username.
 * Temp password. Please change it after receiving your first access token.
 * ADT app client ID, to request the Token for accessing the API
-* External ID, which is used for the cross account role accessing. More about the [Cross Account Role Access](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies-cross-account-resource-access.html). 
+* External ID, which is used for the cross account role accessing. More about the [Cross Account Role Access](https://aws.amazon.com/blogs/apn/securely-accessing-customer-aws-accounts-with-cross-account-iam-roles/). 
 
 ## Generate Access Token and ID Token:
 You will need an Access Token in order to change your password. You will need an ID Token for authenticating you requests in ADT.
