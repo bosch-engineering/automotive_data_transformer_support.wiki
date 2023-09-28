@@ -12,7 +12,7 @@ You will receive an onboarding email. You will find the following information wi
 ## Generate Access Token and ID Token:
 You will need an Access Token in order to change your password. You will need an ID Token for authenticating you requests in ADT.
 
-Create file auth.json with the following content (you can find the [template here](https://github.com/bosch-engineering/automotive_data_transformer_support/blob/main/auth.json))):
+Create file [auth.json](https://github.com/bosch-engineering/automotive_data_transformer_support/blob/main/auth.json) with the following content:
 ```
 {"AuthParameters" : {"USERNAME" : "<your-email>", "PASSWORD" : "<password>"}, "AuthFlow" : "USER_PASSWORD_AUTH", "ClientId" : "<client-id>"}
 ```
