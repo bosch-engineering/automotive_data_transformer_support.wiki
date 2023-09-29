@@ -11,6 +11,7 @@
 Please refer to the documentation, [how to get the ID Token](https://github.com/bosch-engineering/automotive_data_transformer_support/wiki/ADT-User-Account#generate-access-token-and-id-token)
 
 ### Get Channel List of a MF4 file
+Download the request data template [curl_channel_list.json](https://github.com/bosch-engineering/automotive_data_transformer_support/blob/main/curl_channel_list.json).
 ```sh
 curl -X POST --data @curl_channel_list.json \
 -H "Content-Type: application/json" \
@@ -20,6 +21,8 @@ https://api.automotive-data-transformer.com/v1/
 You will get the signal list of the MF4 file. Which could be used for the export quick start tutorial.
 
 ### Export One Signal
+Download the request data template [curl_export_one_signal.json](https://github.com/bosch-engineering/automotive_data_transformer_support/blob/main/curl_export_one_signal.json).
+
 ```sh
 curl -X POST --data @curl_export_one_signal.json \
 -H "Content-Type: application/json" \
