@@ -6,7 +6,29 @@
 
 ## With cURL
 
-TBD
+### Prepare
+#### Get the ID Token at first
+Please refer to the documentation, [how to get the ID Token](https://github.com/bosch-engineering/automotive_data_transformer_support/wiki/ADT-User-Account#generate-access-token-and-id-token)
+
+### Get Channel List of a MF4 file
+```sh
+curl -X POST --data @curl_channel_list.json \
+-H "Content-Type: application/json" \
+-H"Authorization: Bearer <IDToken>" \
+https://api.automotive-data-transformer.com/v1/
+```
+You will get the signal list of the MF4 file. Which could be used for the export quick start tutorial.
+
+### Export One Signal
+```sh
+curl -X POST --data @curl_export_one_signal.json \
+-H "Content-Type: application/json" \
+-H"Authorization: Bearer <IDToken>" \
+https://api.automotive-data-transformer.com/v1/
+```
+
+You will find the exported parquet file of the chosen signal in the output folder.
+
 
 ## With Postman
 Download the Postman [Quick Start Collection](https://github.com/bosch-engineering/automotive_data_transformer_support/blob/main/adt_quick_start.postman_collection.json).
