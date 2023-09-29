@@ -41,7 +41,7 @@ Download the Postman [Quick Start Collection](https://github.com/bosch-engineeri
 <img width="623" alt="image" src="https://github.com/bosch-engineering/automotive_data_transformer_support/assets/54136241/9d035c13-1235-4470-a4a9-fff4875ef793">
 
 #### Setup the ID Token in Postman Collection
-![image](https://github.com/bosch-engineering/automotive_data_transformer_support/assets/54136241/5ee59493-11a7-415f-98ba-803e6586266e)
+![image](https://github.com/bosch-engineering/automotive_data_transformer_support/assets/54136241/8f265865-8f9d-4048-9149-7d0a26bba2ea)
 
 
 ### Get Channel List of a MF4 file
