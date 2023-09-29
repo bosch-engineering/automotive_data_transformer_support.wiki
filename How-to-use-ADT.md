@@ -1,7 +1,7 @@
 # Quick Start
 
-* with cURL
-* with Postman
+* [with cURL](https://github.com/bosch-engineering/automotive_data_transformer_support/wiki/How-to-use-ADT#with-curl)
+* [with Postman](https://github.com/bosch-engineering/automotive_data_transformer_support/wiki/How-to-use-ADT#with-postman)
 
 
 ## With cURL
