@@ -18,4 +18,4 @@ https://docs.aws.amazon.com/IAM/latest/UserGuide/tutorial_cross-account-with-rol
 
 * You can find the external ID and the ADT account ID (MasterAccountName) in the onboarding email.
 
-4. Build the stack.
+4. Leave the rest of the settings in Cloudformation to their default values and proceed with building the stack.

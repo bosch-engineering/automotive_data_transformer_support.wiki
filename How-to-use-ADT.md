@@ -10,8 +10,12 @@
 #### Get the ID Token at first
 Please refer to the documentation, [how to get the ID Token](https://github.com/bosch-engineering/automotive_data_transformer_support/wiki/ADT-User-Account#generate-access-token-and-id-token)
 
+### Prepare your Cross-Account Role Arn. 
+
+You can copy it from your Cloudformation Stack or find it in IAM with the name you assigned to the role.
+
 ### Get Channel List of a MF4 file
-Download the request data template [curl_channel_list.json](https://github.com/bosch-engineering/automotive_data_transformer_support/blob/main/curl_channel_list.json).
+Download the request data template and fill it out: [curl_channel_list.json](https://github.com/bosch-engineering/automotive_data_transformer_support/blob/main/curl_channel_list.json). Don't forget to replace <IDToken> with the generated ID Token.
 ```sh
 curl -X POST --data @curl_channel_list.json \
 -H "Content-Type: application/json" \

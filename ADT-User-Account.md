@@ -49,4 +49,4 @@ curl -X POST --data @change_password.json \
 -H 'Content-Type: application/x-amz-json-1.1' \
 https://cognito-idp.eu-central-1.amazonaws.com/
 ```
-After the password is changed you need to generate a new ID Token again as the old one is invalid.
+After the password is changed you need to generate a new ID Token again by rerunning the generate Access and ID Token request above.
