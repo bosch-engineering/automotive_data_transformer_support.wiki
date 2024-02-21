@@ -13,4 +13,4 @@ Contact us, automotive-data-transformer@bosch.com, if you have interest in ADT a
 Please [create support issue](https://github.com/bosch-engineering/automotive_data_transformer_support/issues).
 
 ## Website
-http://automotive-data-transformer.com
+https://www.bosch-engineering.com/stories/stories-detailpages/automotive-data-transformer.html
