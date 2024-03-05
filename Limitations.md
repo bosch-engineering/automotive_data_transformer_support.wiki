@@ -23,5 +23,9 @@ metadata into JSON
 signals into Parquet or CSV 
 
 **3. Signal Exporting**
+
 3.1. File Type
-Currently ADT is limited to timeseries data, meaning that images and video e.g. ADTF cannot be processed. 
+Currently ADT is limited to timeseries data, meaning that images and video cannot be processed. 
+
+3.2. File Size
+The current version of ADT supports for parsing the measurement files up to 1 GB. 
