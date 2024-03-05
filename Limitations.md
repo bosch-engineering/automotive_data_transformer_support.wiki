@@ -29,3 +29,5 @@ Currently ADT is limited to timeseries data, meaning that images and video canno
 
 3.2. File Size
 The current version of ADT supports for parsing the measurement files up to 1 GB. 
+
+3.3. In the current version, it is not recommended to parse all signals in the measurement file due to cost reasons. 
