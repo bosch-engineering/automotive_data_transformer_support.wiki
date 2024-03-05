@@ -87,3 +87,6 @@ https://github.com/bosch-engineering/automotive_data_transformer_support/blob/ma
 
 ### OpenAPI Doc
 https://github.com/bosch-engineering/automotive_data_transformer_support/blob/main/adt_openapi_v1.json
+
+### ADT Limitations
+https://github.com/bosch-engineering/automotive_data_transformer_support/wiki/Limitations
