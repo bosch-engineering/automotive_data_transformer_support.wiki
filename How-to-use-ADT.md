@@ -16,7 +16,7 @@ Download the request data template [curl_channel_list.json](https://github.com/b
 curl -X POST --data @curl_channel_list.json \
 -H "Content-Type: application/json" \
 -H"Authorization: Bearer <IDToken>" \
-https://api.automotive-data-transformer.com/v1/
+https://api.adt.apps.bosch-engineering.com/v1
 ```
 You will get the signal list of the MF4 file. Which could be used for the export quick start tutorial.
 
@@ -27,7 +27,7 @@ Download the request data template [curl_export_one_signal.json](https://github.
 curl -X POST --data @curl_export_one_signal.json \
 -H "Content-Type: application/json" \
 -H"Authorization: Bearer <IDToken>" \
-https://api.automotive-data-transformer.com/v1/
+https://api.adt.apps.bosch-engineering.com/v1
 ```
 
 You will find the exported parquet file of the chosen signal in the output folder.
