@@ -7,6 +7,9 @@
 ## With cURL
 
 ### Prepare
+#### API URI
+https://api.adt.apps.bosch-engineering.com/v1
+
 #### Get the ID Token at first
 Please refer to the documentation, [how to get the ID Token](https://github.com/bosch-engineering/automotive_data_transformer_support/wiki/ADT-User-Account#generate-access-token-and-id-token)
 
