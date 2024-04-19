@@ -50,3 +50,14 @@ curl -X POST --data @change_password.json \
 https://cognito-idp.eu-central-1.amazonaws.com/
 ```
 After the password is changed you need to generate a new ID Token again as the old one is invalid.
+
+## Generate ID Token Only 
+
+Put the new password into auth.json
+In the same location as auth.json run the script:
+
+```sh
+./get_token.sh
+```
+
+Use the output key in your further Requests in ADT.
