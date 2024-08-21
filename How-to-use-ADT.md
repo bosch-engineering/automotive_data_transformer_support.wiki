@@ -60,6 +60,7 @@ Download the Postman [Quick Start Collection](https://github.com/bosch-engineeri
 -->
 <img width="600" alt="image" src="https://github.com/bosch-engineering/automotive_data_transformer_support/assets/54136241/bf6ff206-e4fe-4d34-820c-c8144d407c22">
 
+
 You will find the ID Token in the `AuthenticationResult`.
 
 #### Setup the ID Token in Postman Collection
@@ -79,9 +80,11 @@ Open the request "Quick Start Get Channels". Fill the needed fields. The input b
 <!--
 <img width="700" alt="image" src="https://github.com/bosch-engineering/automotive_data_transformer_support/assets/54136241/c8b1c9b0-f186-442c-a9b0-b014b6252ec4">
 -->
-
+<!--
 <img width="600" alt="image" src="https://github.com/bosch-engineering/automotive_data_transformer_support/assets/54136241/f6df3d0d-3c07-4853-b55e-9b0a87bf2e0f">
+-->
 
+<img width="582" alt="Screenshot 2024-08-21 at 21 12 53" src="https://github.com/user-attachments/assets/0bd853d7-24ec-4dc5-bf36-4cf1bc007f6f">
 
 You will get the signal list of the MF4 file. Which could be used for the export quick start tutorial.
 
@@ -89,12 +92,7 @@ You will get the signal list of the MF4 file. Which could be used for the export
 ### Export one Signal
 Open the request "Quick Start Export Signal". Fill the needed fields. The input and output bucket must be the buckets that the cross account role has the access to. And then click "Send".
 
-<!--
-<img width="697" alt="image" src="https://github.com/bosch-engineering/automotive_data_transformer_support/assets/54136241/a3fe179b-02f9-4528-a6d8-fbf73dd016da">
--->
-
-<img width="600" alt="image" src="https://github.com/bosch-engineering/automotive_data_transformer_support/assets/54136241/2fde3329-f153-4bf7-91dc-7c811267b5f6">
-
+<img width="600" alt="Screenshot 2024-08-21 at 17 33 21" src="https://github.com/user-attachments/assets/9e311723-ead2-4c7e-ab56-59425ceceb38">
 
 You will find the exported parquet file of the chosen signal in the output folder.
 
