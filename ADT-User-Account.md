@@ -6,21 +6,6 @@ You will receive an onboarding email. You will find the following information wi
 * ADT app client ID, to request the Token for accessing the API
 * External ID, which is used for the cross account role accessing. More about the [Cross Account Role Access](https://aws.amazon.com/blogs/apn/securely-accessing-customer-aws-accounts-with-cross-account-iam-roles/). 
 
-## Generate ID Token:
-You will need an ID Token for authenticating you requests in ADT.
-
-Create file [auth.json](https://github.com/bosch-engineering/automotive_data_transformer_support/blob/main/auth.json) with the following content:
-```
-{"AuthParameters" : {"USERNAME" : "<your-email>", "PASSWORD" : "<password>"}, "AuthFlow" : "USER_PASSWORD_AUTH", "ClientId" : "<client-id>"}
-```
-
-In the same location as auth.json run the following script: [get_token.sh](https://github.com/bosch-engineering/automotive_data_transformer_support/blob/main/get_token.sh):
-
-```sh
-./get_token.sh
-```
-
-Use the output key in your further Requests in ADT.
 
 ## Change your password
 You will need an Access Token in order to change your password. 
