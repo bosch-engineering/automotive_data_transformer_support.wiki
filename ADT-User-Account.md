@@ -14,6 +14,13 @@ Create file [auth.json](https://github.com/bosch-engineering/automotive_data_tra
 {"AuthParameters" : {"USERNAME" : "<your-email>", "PASSWORD" : "<password>"}, "AuthFlow" : "USER_PASSWORD_AUTH", "ClientId" : "<client-id>"}
 ```
 
+In the same location as auth.json run the following script: [get_token.sh](https://github.com/bosch-engineering/automotive_data_transformer_support/blob/main/get_token.sh):
+
+```sh
+./get_token.sh
+```
+
+Use the output key in your further Requests in ADT.
 Run the following command in the location for the file:
 ```sh
 curl -X POST --data @auth.json \
@@ -51,13 +58,3 @@ https://cognito-idp.eu-central-1.amazonaws.com/
 ```
 After the password is changed you need to generate a new ID Token again as the old one is invalid.
 
-## Generate ID Token Only 
-
-Put the new password into auth.json
-In the same location as auth.json run the script:
-
-```sh
-./get_token.sh
-```
-
-Use the output key in your further Requests in ADT.
