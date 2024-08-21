@@ -4,14 +4,28 @@
 * [with Postman](https://github.com/bosch-engineering/automotive_data_transformer_support/wiki/How-to-use-ADT#with-postman)
 
 
-## With cURL
+# Working with cURL
 
-### Prepare
-#### API URI
+## API URI
+
 https://api.adt.apps.bosch-engineering.com/v1
 
-#### Get the ID Token at first
-Please refer to the documentation, [how to get the ID Token](https://github.com/bosch-engineering/automotive_data_transformer_support/wiki/ADT-User-Account#generate-access-token-and-id-token)
+## Generate the ID Token
+
+You will need an ID Token for authenticating you requests in ADT.
+
+Create file [auth.json](https://github.com/bosch-engineering/automotive_data_transformer_support/blob/main/auth.json) with the following content:
+```
+{"AuthParameters" : {"USERNAME" : "<your-email>", "PASSWORD" : "<password>"}, "AuthFlow" : "USER_PASSWORD_AUTH", "ClientId" : "<client-id>"}
+```
+
+In the same location as auth.json run the following script: [get_token.sh](https://github.com/bosch-engineering/automotive_data_transformer_support/blob/main/get_token.sh):
+
+```sh
+./get_token.sh
+```
+
+Use the output key in your further Requests in ADT.
 
 ### Get Channel List of a MF4 file
 Download the request data template [curl_channel_list.json](https://github.com/bosch-engineering/automotive_data_transformer_support/blob/main/curl_channel_list.json).
@@ -36,7 +50,7 @@ https://api.adt.apps.bosch-engineering.com/v1
 You will find the exported parquet file of the chosen signal in the output folder.
 
 
-## With Postman
+# With Postman
 Download the Postman [Quick Start Collection](https://github.com/bosch-engineering/automotive_data_transformer_support/blob/main/adt_quick_start.postman_collection.json).
 
 ### Prepare
