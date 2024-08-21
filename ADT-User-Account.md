@@ -21,27 +21,6 @@ In the same location as auth.json run the following script: [get_token.sh](https
 ```
 
 Use the output key in your further Requests in ADT.
-Run the following command in the location for the file:
-```sh
-curl -X POST --data @auth.json \
--H 'X-Amz-Target: AWSCognitoIdentityProviderService.InitiateAuth' \
--H 'Content-Type: application/x-amz-json-1.1' \
-https://cognito-idp.eu-central-1.amazonaws.com/
-```
-
-As a result you get the following output:
-```json
-{
-  "AuthenticationResult": {
-    "AccessToken": "YourAccesTokeneyJraWQiOiJsT2NEb0V6ZWpOdThlZ1wva1NUNXZSWUNBSG5lO",
-    "ExpiresIn": 86400,
-    "IdToken": "YourIdTokeneyJraWQiOiJqRkh5b05MeWpxakVxWWJUUnlicStVYkF",
-    "RefreshToken": "YourRefreshTokeneyJjdHkiOiJKV1QiLCJlbmMiOiJ",
-    "TokenType": "Bearer"
-  },
-  "ChallengeParameters": {}
-}
-```
 
 ## Change your password
 Create a file named [change_password.json](https://github.com/bosch-engineering/automotive_data_transformer_support/blob/main/change_password.json) with the following content:
